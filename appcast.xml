@@ -3,10 +3,10 @@
   <channel>
     <title>Sakshi</title>
     <item>
-      <title>Sakshi 0.1.1</title>
-      <pubDate>Mon, 30 Nov 2026 21:37:14 GMT</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <title>Sakshi 0.1.2</title>
+      <pubDate>Mon, 30 Nov 2026 22:31:39 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,11 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="5" data-v="0.1.1"><h3>v0.1.1<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<section data-sparkle-version="15" data-v="0.1.2"><h3>v0.1.2<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<ul>
+<li>방식 고르기 창 맨 아래에 「Sakshi 종료」(⌘Q)를 넣었습니다. 녹화 중이면 저장한 뒤 끝납니다.</li>
+</ul></section>
+<section data-sparkle-version="5" data-v="0.1.1"><h3>v0.1.1<small>2026-12-01</small></h3>
 <ul>
 <li>파일 이름의 시각이 실제 녹화를 시작한 시각이 됩니다. 처음 녹화 때 macOS가 「시스템 오디오 녹음」 허용을 묻는 동안 기다린 시간이 이름에 들어가던 것을 고쳤습니다.</li>
 </ul></section>
@@ -30,7 +34,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
 <li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.1.zip" length="3503080" type="application/octet-stream" sparkle:edSignature="4q0gPYNboPG6VLRxO8gPqyouKkWBrvcUZVeE9WjsZuOqYaR435Z05k9DXjWpvm4TlhEjyJf62gx7lq/rCMyhCA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.2.zip" length="3517488" type="application/octet-stream" sparkle:edSignature="fwGPhtS4GSoIEvMOfZvUx1SzrZl+/CLaFNuE4rBWI8FCfqLm0+B2pWGDZr6Fw7mUDPit6nkV1d7U/apSJUA8CA=="/>
     </item>
   </channel>
 </rss>
