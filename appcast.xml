@@ -3,10 +3,10 @@
   <channel>
     <title>Sakshi</title>
     <item>
-      <title>Sakshi 0.1.3</title>
-      <pubDate>Mon, 30 Nov 2026 23:15:24 GMT</pubDate>
-      <sparkle:version>27</sparkle:version>
-      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <title>Sakshi 0.1.4</title>
+      <pubDate>Mon, 30 Nov 2026 23:51:06 GMT</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,13 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="27" data-v="0.1.3"><h3>v0.1.3<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<section data-sparkle-version="29" data-v="0.1.4"><h3>v0.1.4<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<ul>
+<li>화면이 거의 바뀌지 않는 녹화(정지 화면 · 움직임 없는 영역 · 최소화한 창)에서 영상이 몇 장만 저장되던 것을 고쳤습니다. 화면이 멈춰 있어도 영상 길이가 녹화 길이와 같습니다.</li>
+<li>그런 녹화에서 자주 나던 파일 쓰기 오류(시작 4초 뒤 · 2~4초를 잃음)를 줄이도록 고쳤습니다.</li>
+<li>마무리 때 쓰기 오류가 나면 「나눠 저장했습니다」 대신 「끝부분을 잃었을 수 있습니다」로 알립니다.</li>
+</ul></section>
+<section data-sparkle-version="27" data-v="0.1.3"><h3>v0.1.3<small>2026-12-01</small></h3>
 <ul>
 <li>설정의 「녹화」 탭을 「영상」 · 「음성」 · 「저장」 세 탭으로 나눴습니다(설정 탭: 일반 · 영상 · 음성 · 저장 · 로그 · 업데이트 · 정보).</li>
 <li>설정 › 영상 › 전체 화면 › 녹화할 화면: 모니터가 여럿일 때 전체 화면을 어느 화면으로 녹화할지 미리 정합니다. 기본은 「메인 모니터」이고, 모니터 하나를 고르거나 지금처럼 「매번 고르기」를 고를 수 있습니다. 고른 모니터를 빼 두면 메인 모니터로 녹화하고 설정에 주황 줄로 알립니다.</li>
@@ -44,7 +50,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
 <li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.3.zip" length="3720799" type="application/octet-stream" sparkle:edSignature="+1+IIG36LBYftHpeEDTp6oVcuqaGAuEyh7J1s6FWonWzhqoP2CNvx3gIOYWO1G+HVysLuN6pyXgvV0xNrpr6AQ=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.4.zip" length="3727894" type="application/octet-stream" sparkle:edSignature="8VBAd61qZ4NDPtbX1ghbTBVc38cqsUY+8eJZ7D62XCaOcwYM88TIGrb4Oj8mUl7JNq5U83Mlyz5eW+vzYM1WDA=="/>
     </item>
   </channel>
 </rss>
