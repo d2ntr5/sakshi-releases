@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Sakshi</title>
+    <item>
+      <title>Sakshi 0.1.0</title>
+      <pubDate>Mon, 30 Nov 2026 16:23:32 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>
+section h3 { margin: 0 0 2px; font-size: 1.05em; }
+section h3 small { font-weight: normal; color: #8E8E93; margin-left: 6px; }
+section .tag { font-size: 0.8em; font-weight: bold; color: #fff; background: #0A84FF; border-radius: 4px; padding: 0 5px; margin-left: 6px; }
+section ul { margin: 0 0 12px; padding-left: 18px; }
+.sparkle-installed-version > * { display: none; }
+.sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
+.sparkle-installed-version ~ section { display: none; }
+</style>
+<section data-sparkle-version="3" data-v="0.1.0"><h3>v0.1.0<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<ul>
+<li>처음 버전: 메뉴 막대 아이콘 · ⌃⌥⌘R 로 녹화 방식(전체 화면 · 앱 창 · 영역 선택)을 골라 바로 녹화하고, 다시 누르면 멈춰 저장합니다.</li>
+<li>전체 화면은 맥 상단 메뉴 막대를 빼고 녹화합니다. 모니터가 여럿이면 녹화할 화면을 고릅니다.</li>
+<li>소리: 전체 화면 · 영역 선택은 맥 소리 전체, 앱 창은 그 앱 소리만. 녹음할 출력 장치(가상 장치 포함)를 고르거나 소리 없이(음소거) 녹화할 수 있습니다.</li>
+<li>영역 선택은 상자 위(또는 아래)의 막대로 녹화 · 멈춤합니다.</li>
+<li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
+<li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
+</ul></section>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.0.zip" length="3499864" type="application/octet-stream" sparkle:edSignature="e2lTiZpff/gqANNMYAvS8x1INpXE1Whg02PU4y4VRAbttpmbb+5NGPVRiRa/+Ohsfw5jxRs3sSS/EkkA4ST3Cg=="/>
+    </item>
+  </channel>
+</rss>
