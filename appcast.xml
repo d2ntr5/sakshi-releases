@@ -3,10 +3,10 @@
   <channel>
     <title>Sakshi</title>
     <item>
-      <title>Sakshi 0.1.2</title>
-      <pubDate>Mon, 30 Nov 2026 22:31:39 GMT</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <title>Sakshi 0.1.3</title>
+      <pubDate>Mon, 30 Nov 2026 23:15:24 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,17 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="15" data-v="0.1.2"><h3>v0.1.2<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<section data-sparkle-version="27" data-v="0.1.3"><h3>v0.1.3<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<ul>
+<li>설정의 「녹화」 탭을 「영상」 · 「음성」 · 「저장」 세 탭으로 나눴습니다(설정 탭: 일반 · 영상 · 음성 · 저장 · 로그 · 업데이트 · 정보).</li>
+<li>설정 › 영상 › 전체 화면 › 녹화할 화면: 모니터가 여럿일 때 전체 화면을 어느 화면으로 녹화할지 미리 정합니다. 기본은 「메인 모니터」이고, 모니터 하나를 고르거나 지금처럼 「매번 고르기」를 고를 수 있습니다. 고른 모니터를 빼 두면 메인 모니터로 녹화하고 설정에 주황 줄로 알립니다.</li>
+<li>설정 › 음성 › 녹음 음량: 파일에 들어가는 소리 크기를 0–200 %(5 % 단위, 기본 100 %)로 정합니다. 맥 음량과 따로이고, 크게 해도 소리가 찢어지지 않게 큰 소리는 부드럽게 누릅니다. 100 %가 아니면 방식 고르기 창 아래에 「 · 150%」처럼 보입니다.</li>
+<li>설정 › 저장 › 파일 나누기: 파일이 정한 크기(500 MB · 1 GB(기본) · 2 GB · 직접 입력 100 MB–100 GB · 나누지 않음)를 넘으면 녹화를 멈추지 않고 다음 파일로 이어서 저장합니다. 나뉜 파일은 「…-part-01.mp4」 「-part-02」 …이고 조각마다 따로 재생되며, 멈추면 Finder가 모두 고른 채 열립니다.</li>
+<li>앱 창 녹화 중 파일 쓰기가 실패하면 그 파일은 쓴 데까지 남기고 바로 다음 파일로 이어 녹화합니다. 멈춘 뒤 나눠 저장했다고 알리고, 원인을 찾을 수 있게 녹화 로그에 오류와 화면 조각 정보를 남깁니다. 녹화 중 파일을 2초마다 써 두어(전에는 10초) 갑자기 끝나도 잃는 부분이 짧습니다.</li>
+<li>앱 창 녹화 중 그 창이 닫히면 저장한 뒤 「녹화하던 창이 닫혀 녹화를 멈췄습니다」로 알립니다.</li>
+<li>영역 선택을 다른 모니터 쪽으로 끌어도 상자가 시작한 화면 안에서 멈춥니다. 크기 글자와 실제 녹화 크기가 늘 같습니다.</li>
+</ul></section>
+<section data-sparkle-version="15" data-v="0.1.2"><h3>v0.1.2<small>2026-12-01</small></h3>
 <ul>
 <li>방식 고르기 창 맨 아래에 「Sakshi 종료」(⌘Q)를 넣었습니다. 녹화 중이면 저장한 뒤 끝납니다.</li>
 </ul></section>
@@ -34,7 +44,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
 <li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.2.zip" length="3517488" type="application/octet-stream" sparkle:edSignature="fwGPhtS4GSoIEvMOfZvUx1SzrZl+/CLaFNuE4rBWI8FCfqLm0+B2pWGDZr6Fw7mUDPit6nkV1d7U/apSJUA8CA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.3.zip" length="3720799" type="application/octet-stream" sparkle:edSignature="+1+IIG36LBYftHpeEDTp6oVcuqaGAuEyh7J1s6FWonWzhqoP2CNvx3gIOYWO1G+HVysLuN6pyXgvV0xNrpr6AQ=="/>
     </item>
   </channel>
 </rss>
