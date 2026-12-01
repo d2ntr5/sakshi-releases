@@ -3,10 +3,10 @@
   <channel>
     <title>Sakshi</title>
     <item>
-      <title>Sakshi 0.1.7</title>
-      <pubDate>Tue, 01 Dec 2026 06:03:12 GMT</pubDate>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <title>Sakshi 0.1.8</title>
+      <pubDate>Tue, 01 Dec 2026 06:50:13 GMT</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,14 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="46" data-v="0.1.7"><h3>v0.1.7<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<section data-sparkle-version="48" data-v="0.1.8"><h3>v0.1.8<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<ul>
+<li>파일 나누기 녹화 중에 저장 폴더 이름을 바꾸면 그 뒤로 파일이 나뉘지 않고 한 파일이 계속 커지던 것을 고쳤습니다. 폴더를 옮겨도 정한 크기마다 나누고, 다음 파일은 옮겨진 폴더에 만듭니다.</li>
+<li><b>예약한 앱 창이 시작 시각에 없으면 녹화하지 않습니다.</b> 0.1.6부터는 같은 제목의 창이 없으면 그 앱의 맨 앞 창을 대신 녹화했는데, 이 때문에 예약하지 않은 창(같은 앱의 다른 창 · 다른 프로필 창)이 녹화될 수 있었습니다. 이제 같은 앱의 같은 제목 창만 녹화하고(고를 때의 앱이 아직 켜져 있으면 그 앱의 창만), 없으면 「예약한 창 ‘…’을 찾지 못해 녹화하지 않았습니다」로 알리고 예약을 지웁니다.</li>
+<li>예약 녹화 창을 열 때마다 녹화 방식이 「전체 화면」으로 돌아가던 것을 고쳤습니다. 마지막으로 고른 방식과 화면 · 앱 창 · 영역을 기억합니다(그 화면 · 창이 지금 없으면 처음 값).</li>
+<li>단축키 칸에서 다른 앱이 먼저 쓰는 조합(예: Vinyasa의 ⌃⌥R)을 눌러도 여전히 아무 말이 없던 것을 고쳤습니다. 보조 키를 떼면 「⌃⌥와 함께 누른 키가 Sakshi에 오지 않았습니다 — …」가 보입니다.</li>
+</ul></section>
+<section data-sparkle-version="46" data-v="0.1.7"><h3>v0.1.7<small>2026-12-01</small></h3>
 <ul>
 <li>녹화 중 저장 폴더 이름을 바꾸거나 휴지통으로 옮기면 파일은 남는데도 「녹화 파일을 저장하지 못했습니다」가 뜨던 것을 고쳤습니다. 이제 옮겨진 폴더에 그대로 저장하고, 파일 이름을 시작 시각으로 맞추고, Finder로 그 위치를 보여 주며 「저장 폴더가 녹화 중 옮겨지거나 지워졌습니다 · 파일은 …에 있습니다」(휴지통이면 「(휴지통)」)로 알립니다.</li>
 <li>파일 나누기로 여러 파일이 된 녹화에서 첫 파일(-part-01)이 멈춘 뒤 Finder · 기록에서 빠지던 것을 고쳤습니다.</li>
@@ -78,7 +85,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
 <li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.7.zip" length="4299422" type="application/octet-stream" sparkle:edSignature="bqssUucgWQW9KIWRIn6I344BsCiZeF29cKyIeaeIikuuUl9xG0ILDeAEXLTRmI4c877MtWflGS6pYy4mpb7uCA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.8.zip" length="4323958" type="application/octet-stream" sparkle:edSignature="SHeXRERm+QhdEfVLTHfNAQfszRupDD/o79CvrqS9q2SRFhQla/+J/FW+XFhyl97FsQyJniIK+uRa9NVvF0SdAA=="/>
     </item>
   </channel>
 </rss>
