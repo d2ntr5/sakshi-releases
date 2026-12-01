@@ -3,10 +3,10 @@
   <channel>
     <title>Sakshi</title>
     <item>
-      <title>Sakshi 0.1.4</title>
-      <pubDate>Mon, 30 Nov 2026 23:51:06 GMT</pubDate>
-      <sparkle:version>29</sparkle:version>
-      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <title>Sakshi 0.1.5</title>
+      <pubDate>Tue, 01 Dec 2026 00:31:25 GMT</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,18 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="29" data-v="0.1.4"><h3>v0.1.4<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<section data-sparkle-version="37" data-v="0.1.5"><h3>v0.1.5<span class="tag">설치할 버전</span><small>2026-12-01</small></h3>
+<ul>
+<li>영역 · 앱 창 녹화에서 몇 초마다 파일 쓰기 오류가 나 2~4초씩 잃던 것을 고쳤습니다(파일을 조각으로 나눠 쓰던 방식을 끔).</li>
+<li><b>예약 녹화</b>: 방식 고르기 창의 「예약 녹화…」로 시작 · 종료 시각과 녹화 방식(전체 화면 · 앱 창 · 영역)을 정해 두면 그 시각에 저절로 녹화하고 멈춥니다. 예약은 하나이고, 메뉴 막대 아이콘 옆에 「◷ 오후 2:00」처럼 보입니다. 시작 10초 전 화면 가운데에 카운트다운이 뜨고(esc · 누르면 예약 취소, 패널에서 끌 수 있음), 예약 동안 맥이 저절로 잠들지 않게 막고 시작 1분 전부터 화면을 켜 둡니다. Sakshi를 다시 켜도 예약은 남고, 시작 시각이 지났으면 지우고 알립니다.</li>
+<li>설정 › 영상 › 녹화 중 영역 표시 숨기기: 켜면 영역 녹화가 시작될 때 상자 테두리를 1초 깜빡인 뒤 상자 · 조작 막대를 감춥니다(멈춤은 메뉴 막대 아이콘 · 단축키).</li>
+<li>⌘C · ⌘V 같은 다른 앱이 쓰는 단축키와 macOS 단축키(⌘스페이스 등)는 녹화 단축키로 넣을 수 없습니다(그 앱의 복사 · 붙여넣기를 막던 것). 전에 넣어 둔 것은 기본값 ⌃⌥⌘R로 돌아갑니다.</li>
+<li>Sakshi를 한 번 더 실행해도 두 개가 뜨지 않고 이미 떠 있는 Sakshi를 씁니다.</li>
+<li>녹화 중 저장 폴더 이름을 바꾸거나 옮기거나 지워도 「저장하지 못했습니다」 대신 파일의 실제 위치를 알리고 Finder로 보여 줍니다. 고른 저장 폴더는 이름을 바꿔도 따라갑니다.</li>
+<li>녹화를 여러 번 한 뒤 메모리가 풀리지 않고 쌓이던 것을 고쳤습니다.</li>
+<li>녹화 중 설정의 바꿀 수 없는 줄(소리 녹음 · 녹음 음량 · 파일 형식 · 파일 나누기)이 흐리게 보입니다. 첫 실행 가이드의 「설정 › 녹화」를 「설정 › 저장」으로 고쳤습니다.</li>
+</ul></section>
+<section data-sparkle-version="29" data-v="0.1.4"><h3>v0.1.4<small>2026-12-01</small></h3>
 <ul>
 <li>화면이 거의 바뀌지 않는 녹화(정지 화면 · 움직임 없는 영역 · 최소화한 창)에서 영상이 몇 장만 저장되던 것을 고쳤습니다. 화면이 멈춰 있어도 영상 길이가 녹화 길이와 같습니다.</li>
 <li>그런 녹화에서 자주 나던 파일 쓰기 오류(시작 4초 뒤 · 2~4초를 잃음)를 줄이도록 고쳤습니다.</li>
@@ -50,7 +61,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
 <li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.4.zip" length="3727894" type="application/octet-stream" sparkle:edSignature="8VBAd61qZ4NDPtbX1ghbTBVc38cqsUY+8eJZ7D62XCaOcwYM88TIGrb4Oj8mUl7JNq5U83Mlyz5eW+vzYM1WDA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.5.zip" length="4140175" type="application/octet-stream" sparkle:edSignature="028v69hnDxOl33SKIuzpc4UnmlZ/9zYaUej6oO0/1TPOpU6sBahYNkDxWa9SL0rchGjKq+aS3JRXAdU1kB9XBw=="/>
     </item>
   </channel>
 </rss>
