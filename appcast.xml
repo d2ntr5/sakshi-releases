@@ -3,10 +3,10 @@
   <channel>
     <title>Sakshi</title>
     <item>
-      <title>Sakshi 0.1.10</title>
-      <pubDate>Wed, 02 Dec 2026 05:43:44 GMT</pubDate>
-      <sparkle:version>77</sparkle:version>
-      <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+      <title>Sakshi 0.1.11</title>
+      <pubDate>Wed, 02 Dec 2026 08:41:54 GMT</pubDate>
+      <sparkle:version>79</sparkle:version>
+      <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,13 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="77" data-v="0.1.10"><h3>v0.1.10<span class="tag">설치할 버전</span><small>2026-12-02</small></h3>
+<section data-sparkle-version="79" data-v="0.1.11"><h3>v0.1.11<span class="tag">설치할 버전</span><small>2026-12-02</small></h3>
+<ul>
+<li>튜토리얼이 esc 키로 닫히지 않던 것을 고쳤습니다.</li>
+<li>설정 › 일반 「튜토리얼 · 지금 보기」가 앞서 보던 장으로 열리던 것을 고쳤습니다. 열 때마다 첫 장부터 보입니다.</li>
+<li>튜토리얼 설정 장의 설명에 별표(**)가 그대로 보이던 것을 고쳤습니다.</li>
+</ul></section>
+<section data-sparkle-version="77" data-v="0.1.10"><h3>v0.1.10<small>2026-12-02</small></h3>
 <ul>
 <li><b>튜토리얼</b>: Sakshi를 열면 「Sakshi 튜토리얼」 창이 열립니다. 메뉴 막대 아이콘으로 실행된다는 것, 창 없이 단축키 · 아이콘으로 바로 녹화, 앱 소리 녹음, 3가지 녹화 방식, 예약 녹화, 설정을 장마다 보여 주고, <b>오른쪽에서 그 기능의 실제 설정(머리 색 · 로그인 시 실행 · 단축키 · 녹음 장치 · 음량 · 영역 조작 막대 · 저장 위치 · 파일 나누기 등)을 바로 바꿀 수 있습니다.</b> 화면 기록을 아직 허용하지 않았으면 「시스템 설정 열기」 단추가 있는 허용 장이 들어갑니다(넘어가도 됩니다).</li>
 <li>마지막 장 「다시 열지 않기」, 또는 설정 › 일반 › 시작 「앱 실행 시 튜토리얼 다시 열지 않기」를 켜면 더 열리지 않습니다. 설정 › 일반 › 시작 「튜토리얼 · 지금 보기」로 언제든 다시 봅니다. 맥을 켤 때 로그인 항목으로 켜지면 열리지 않습니다.</li>
@@ -96,7 +102,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
 <li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.10.zip" length="4504830" type="application/octet-stream" sparkle:edSignature="GgkqZSlSDl0SvxXcR5P1l+AYnqWwGDaSHeLPc1muSqGNTIvRmWwI/YC78TiBtjq+hDT7LA0sOWotWJ/IHR2GAA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.11.zip" length="4502604" type="application/octet-stream" sparkle:edSignature="j2zangyrQfoTbPZlvmRQF4v2MeJ2DThMdgAIG1HE6nCvQRTWKjty1fnfGJycX+ms3Mg/hP7gWO3gLZ79c76oBg=="/>
     </item>
   </channel>
 </rss>
