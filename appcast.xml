@@ -3,10 +3,10 @@
   <channel>
     <title>Sakshi</title>
     <item>
-      <title>Sakshi 0.1.11</title>
-      <pubDate>Wed, 02 Dec 2026 08:41:54 GMT</pubDate>
-      <sparkle:version>79</sparkle:version>
-      <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
+      <title>Sakshi 0.1.12</title>
+      <pubDate>Sun, 06 Dec 2026 10:16:04 GMT</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,15 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="79" data-v="0.1.11"><h3>v0.1.11<span class="tag">설치할 버전</span><small>2026-12-02</small></h3>
+<section data-sparkle-version="101" data-v="0.1.12"><h3>v0.1.12<span class="tag">설치할 버전</span><small>2026-12-06</small></h3>
+<ul>
+<li>녹화를 시작할 때 macOS가 늦게 응답하면 녹화는 이미 되고 있는데 메뉴 막대가 ■로 바뀌지 않고 아이콘 · 단축키가 먹지 않던 것을 고쳤습니다(한 번 20초). 이제 첫 화면이 들어오는 순간 녹화 중으로 바뀝니다.</li>
+<li>방식 고르기 창이 열린 채 esc를 누르면 뒤의 튜토리얼 · 예약 녹화 창이 닫히던 것을 고쳤습니다. 이제 방식 고르기 창만 닫힙니다.</li>
+<li>「로그인 시 Sakshi 실행」 같은 스위치 줄은 글자를 눌러도 켜고 끌 수 있습니다.</li>
+<li>튜토리얼에서 연 예약 녹화 창이 튜토리얼 옆에 열립니다(가운데를 가리지 않음).</li>
+<li>튜토리얼 2장의 Dock 설명을 실제 동작에 맞게 고쳤습니다. 방식 고르기 창 톱니 단추를 VoiceOver가 「설정」으로 읽습니다.</li>
+</ul></section>
+<section data-sparkle-version="79" data-v="0.1.11"><h3>v0.1.11<small>2026-12-02</small></h3>
 <ul>
 <li>튜토리얼이 esc 키로 닫히지 않던 것을 고쳤습니다.</li>
 <li>설정 › 일반 「튜토리얼 · 지금 보기」가 앞서 보던 장으로 열리던 것을 고쳤습니다. 열 때마다 첫 장부터 보입니다.</li>
@@ -102,7 +110,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>저장: 파일 형식(MP4 · MOV) · 저장 위치(기본 동영상 › Sakshi)를 설정에서 고르고, 멈추면 Finder 에서 파일을 보여 줍니다(끌 수 있음).</li>
 <li>설정: 일반 · 녹화 · 로그 · 업데이트 · 정보, 머리 색 · 화면 모드 · 글씨 크기, 앱 안 업데이트.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.11.zip" length="4502604" type="application/octet-stream" sparkle:edSignature="j2zangyrQfoTbPZlvmRQF4v2MeJ2DThMdgAIG1HE6nCvQRTWKjty1fnfGJycX+ms3Mg/hP7gWO3gLZ79c76oBg=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/sakshi-releases/main/releases/Sakshi-0.1.12.zip" length="4521780" type="application/octet-stream" sparkle:edSignature="Lsm+7LWidvywIYm7mUiZ56t57Tclfh2XkNUqb6GXHz5RzPQpTJ9BFnSeKz/ymFkKVrARP2FANnHp3cfaQwF3Aw=="/>
     </item>
   </channel>
 </rss>
